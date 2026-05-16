@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fadhil XRPL2 Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    
+
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+
+  <nav>
+    <div class="logo">Fadhil_XRPL2</div>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div class="menu-toggle" id="menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+
+  <section class="hero" id="home">
+
+    <div class="hero-text">
+
+      <h1>
+        Digital Architect & <br>
+        <span>Front-End Developer</span>
+      </h1>
+
+      <p>
+        Membantu Anda membangun solusi digital
+        yang elegan dan fungsional.
+      </p>
+
+      <div class="buttons">
+        <a href="#portfolio" class="btn btn-primary">
+          View Portfolio
+        </a>
+
+        <a href="#contact" class="btn btn-secondary">
+          Contact Me
+        </a>
+      </div>
+
+    </div>
+
+    <div class="hero-image">
+      <img src="IMG-20241223-WA0016.jpg" alt="">
+    </div>
+
+  </section>
+
+  <!-- PORTFOLIO -->
+
+  <section id="portfolio">
+
+    <div class="title">
+      <h2>My Portfolio</h2>
+    </div>
+
+    <div class="portfolio-grid">
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1172&auto=format&fit=crop" alt="">
+        <div class="card-content">
+          <h3>Website Sekolah</h3>
+          <p>
+            Website modern sekolah digital dengan
+            tampilan responsive dan elegan.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?q=80&w=1170&auto=format&fit=crop" alt="">
+        <div class="card-content">
+          <h3>Dashboard Admin</h3>
+          <p>
+            Dashboard management modern untuk
+            monitoring data dan pengguna.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?q=80&w=1170&auto=format&fit=crop" alt="">
+        <div class="card-content">
+          <h3>Mobile App UI</h3>
+          <p>
+            UIUX aplikasi mobile dengan desain
+            clean dan user friendly.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ABOUT -->
+
+  <section id="about">
+
+    <div class="about">
+
+      <img src="IMG_20250103_093047_561.webp" alt="">
+
+      <div class="about-text">
+
+        <h2>About Me</h2>
+
+        <p>
+          Halo saya Fadhil, siswa XRPL 2 yang fokus
+          membuat website modern, responsive,
+          dan interaktif menggunakan HTML, CSS,
+          dan JavaScript.
+          <br><br>
+          Saya suka membuat tampilan website
+          yang clean, elegan, dan nyaman digunakan.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer id="contact">
+
+  <h3>Fadhil_XRPL2</h3>
+
+  <div class="socials">
+
+    <a href="https://wa.me/+62895359874455" target="_blank">
+      WhatsApp
+    </a>
+
+    <a href="https://instagram.com/fadhill_anwarrzz" target="_blank">
+      Instagram
+    </a>
+
+  </div>
+
+  <p class="copyright">
+    © 2026 All Rights Reserved
+  </p>
+
+</footer>
+
+  <script>
+
+    const menuToggle = document.getElementById('menu-toggle');
+    const navLinks = document.getElementById('navLinks');
+
+    menuToggle.onclick = () => {
+      navLinks.classList.toggle('active');
+    }
+
+  </script>
+
+</body>
+</html>
